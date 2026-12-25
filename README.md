@@ -125,7 +125,7 @@ second implementation of delivery to keep in sync with the first.
 ### OMP
 
 omp does not read plugin monitors on its own; the
-[`omp-monitor`](https://github.com/Orange-County-AI/omp-monitor) extension
+[`omp-monitor`](https://github.com/execution-associates/omp-monitor) extension
 does, from v0.3.0. Install it, then make this plugin visible the same way:
 
 ```sh
